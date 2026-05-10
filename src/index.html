@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Voting Pro | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="glass-container">
+        <header>
+            <h1><i class="ri-shield-check-line"></i> E-VOTING <span>PRO</span></h1>
+        </header>
+
+        <div class="grid">
+            <section class="card">
+                <h3><i class="ri-user-add-line"></i> Registrasi</h3>
+                <input type="text" id="voterName" placeholder="Nama Pemilih">
+                <button onclick="uiTambahVoter()">Daftar Pemilih</button>
+                <hr>
+                <input type="text" id="candName" placeholder="Nama Kandidat">
+                <button class="secondary" onclick="uiTambahCand()">Tambah Kandidat</button>
+            </section>
+
+            <section class="card">
+                <h3><i class="ri-fingerprint-line"></i> Area Voting</h3>
+                <select id="selVoter"></select>
+                <select id="selCand"></select>
+                <button class="btn-vote" onclick="uiVote()">SUBMIT VOTE</button>
+            </section>
+        </div>
+
+        <section class="card result-card">
+            <h3><i class="ri-bar-chart-box-line"></i> Live Score</h3>
+            <div id="resultDisplay" class="score-grid"></div>
+        </section>
+    </div>
+    <script src="voting.js"></script>
+    <script>
+        const system = new SistemVoting();
+        // Logika UI untuk update tampilan (Dropdown & Score) ada di sini...
+    </script>
+</body>
+</html>
