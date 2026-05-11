@@ -1,5 +1,5 @@
 {
-  "name": "evoting-app",
+  "name": "aplikasi_evoting",
   "version": "1.0.0",
   "scripts": {
     "test": "jest"
